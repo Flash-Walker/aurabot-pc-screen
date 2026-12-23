@@ -1,0 +1,10 @@
+{
+  "@flash-walker/pc-screen": {
+    "version": "0.2.0",
+    "artifact": {
+      "url": "https://github.com/Flash-Walker/aurabot-pc-screen/releases/download/v0.2.0/pc-screen-0.2.0.zip",
+      "sha256": "2d573b02776e1cc175863b6cc81c44178e2b4cc41f4b54adde3d80b23242f4dd",
+      "size": 12914
+    }
+  }
+}
