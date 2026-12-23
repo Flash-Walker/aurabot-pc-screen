@@ -1,0 +1,24 @@
+{
+  "name": "@flash-walker/pc-screen",
+  "version": "0.2.0",
+  "description": "只读地看主人 Windows 电脑的屏幕（多显示器）：按间隔自动看一眼并主动说一句，也可以被她随时调用看图",
+  "license": "MIT",
+  "author": "Flash-Walker",
+  "type": "module",
+  "main": "index.mjs",
+  "keywords": ["aurabot", "aurabot-module", "pc-screen", "windows"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Flash-Walker/aurabot-pc-screen.git"
+  },
+  "aurabot": {
+    "api": 3,
+    "displayName": "电脑屏幕",
+    "category": "tool",
+    "kind": "plugin",
+    "platforms": ["*"],
+    "capabilities": ["filesystem", "process"],
+    "minPluginVersion": "2.0.0-beta.62",
+    "usage": "主人私聊：说「现在给你权限，允许你读我的屏幕」开启定时读屏（默认每 5 分钟）；说「收回读屏权限」关闭；/读屏幕 手动看一次；工具 pc_screen_look 可随时看图（detail=true 精读文字，recent=1~3 回看最近缓存的截图）。"
+  }
+}
